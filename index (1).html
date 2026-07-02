@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CDS Network Hosting</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{
+background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),url("fondo.jpg") no-repeat center center fixed;
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+color:#fff;min-height:100vh;display:flex;justify-content:center;align-items:center;padding:30px}
+.card{width:900px;max-width:95%;background:rgba(20,25,35,.78);backdrop-filter:blur(8px);
+border:1px solid rgba(255,255,255,.15);border-radius:20px;padding:35px;
+box-shadow:0 0 30px rgba(0,0,0,.6)}
+h1{text-align:center;color:#00d4ff;font-size:42px}
+h2{text-align:center;margin:10px 0 20px}
+p{text-align:center}
+.section{margin-top:25px;line-height:2}
+.section b{color:#00d4ff}
+.btn{display:block;width:max-content;margin:35px auto 15px;background:#5865F2;color:#fff;
+text-decoration:none;padding:18px 38px;border-radius:12px;font-weight:700;transition:.25s}
+.btn:hover{transform:scale(1.05);background:#4752C4}
+.counter{text-align:center;font-size:28px;color:#00ff99;font-weight:bold}
+.footer{text-align:center;margin-top:25px;color:#ddd}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>🚀 NEX Network Hosting 🚀</h1>
+<h2>💎 Calidad sin límites, rendimiento profesional</h2>
+<p>🛠️ Soporte 24/7 con atención rápida y confiable</p>
+
+<div class="section">
+<b>🎮 Servicios disponibles</b><br>
+• SA-MP<br>
+• MTA<br>
+• VPS<br>
+• Bots 🤖<br>
+• Puertos 🌐<br>
+• Dominios 🔗<br>
+• Minecraft
+</div>
+
+<div class="section">
+<b>🔥 Lo que nos diferencia</b><br>
+✔️ Precios competitivos<br>
+✔️ Alta estabilidad<br>
+✔️ Máximo rendimiento<br>
+✔️ Planes con sorpresas incluidas 🎁
+</div>
+
+<div class="section">
+<b>📦 Nuestros planes</b><br>
+• Hosting VPS<br>
+• Hosting SA-MP<br>
+• Hosting Bots<br>
+• Hosting Puertos<br>
+• Hosting MTA<br>
+• Hosting Minecraft
+</div>
+
+<a class="btn" href="https://discord.gg/7XaMrEW4W4" target="_blank" onclick="clickDiscord()">🚀 UNIRME AL DISCORD</a>
+
+<div class="counter">
+Personas que hicieron clic: <span id="contador">0</span>
+</div>
+
+<div class="footer">
+🏆 Somos tu mejor opción en calidad y precio.<br><br>
+💬 Únete a NEX Network Hosting y lleva tu proyecto al siguiente nivel.<br>
+💸 ¡Obtén los mejores precios desde hoy!
+</div>
+</div>
+
+<script>
+let c=parseInt(localStorage.getItem("contadorDiscord")||"0");
+document.getElementById("contador").textContent=c;
+function clickDiscord(){
+ c++;
+ localStorage.setItem("contadorDiscord",c);
+ document.getElementById("contador").textContent=c;
+}
+</script>
+</body>
+</html>
